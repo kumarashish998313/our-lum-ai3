@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09111d">
+  <meta name="description" content="OUR LUM AI — a clean, focused AI assistant.">
+  <title>OUR LUM AI</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><span class="brand-mark">L</span><span>OUR <b>LUM AI</b></span></div>
+      <button class="new-chat" id="newChat">＋ <span>New chat</span></button>
+      <div class="side-label">YOUR SPACE</div>
+      <div class="side-note">A simple place to think, build and explore.</div>
+      <div class="sidebar-bottom"><span class="status-dot"></span><span id="connectionLabel">Connecting…</span></div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-button" id="menuButton" aria-label="Toggle menu">☰</button>
+        <div class="top-title">Workspace <span class="model-pill">LUM · AI</span></div>
+        <a class="github-link" href="https://github.com/kumarashish998313/our-lum-ai3" target="_blank" rel="noreferrer">Source ↗</a>
+      </header>
+      <section class="conversation" id="conversation" aria-live="polite">
+        <div class="welcome" id="welcome">
+          <div class="eyebrow"><span></span> YOUR AI WORKSPACE</div>
+          <h1>Ideas start<br><em>somewhere.</em></h1>
+          <p>Ask a question, explore an idea, or work through a problem. Start with anything.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Explain a difficult topic in simple words."><span>↗</span><b>Learn something</b><small>Make complex topics simple</small></button>
+            <button class="suggestion" data-prompt="Help me plan and structure a small project."><span>⌘</span><b>Build a project</b><small>Turn an idea into steps</small></button>
+            <button class="suggestion" data-prompt="Review this code and point out bugs and risks:"><span>{ }</span><b>Review code</b><small>Find flaws and improve it</small></button>
+          </div>
+        </div>
+        <div class="messages" id="messages"></div>
+      </section>
+      <footer class="composer-wrap">
+        <form class="composer" id="chatForm">
+          <textarea id="messageInput" rows="1" maxlength="12000" placeholder="Message OUR LUM AI…" aria-label="Message OUR LUM AI"></textarea>
+          <div class="composer-tools">
+            <span class="composer-hint">Enter to send · Shift + Enter for a new line</span>
+            <button class="send-button" id="sendButton" type="submit" aria-label="Send message">↑</button>
+          </div>
+        </form>
+        <p class="disclaimer">AI can make mistakes. Check important information.</p>
+      </footer>
+    </main>
+  </div>
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>
